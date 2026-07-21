@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Glow View Parlour - Professional beauty treatments designed to make you look and feel your best. Bridal makeup, hair styling, skin care and more.">
+    <meta name="keywords" content="beauty parlour, salon, bridal makeup, hair spa, facial, skin care, manicure, pedicure">
+    <meta name="author" content="Glow View Parlour">
+    <title>Glow View Parlour - Enhancing Your Natural Beauty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-circle"></div>
+            <p class="loader-text">Glow View Parlour</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-spa"></i></span>
+                <span class="logo-text">Glow View</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-tagline">Welcome to</p>
+            <h1 class="hero-title">Glow View Parlour</h1>
+            <p class="hero-subtitle">Enhancing Your Natural Beauty</p>
+            <p class="hero-description">Professional beauty treatments designed to make you look and feel your best.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+                <a href="https://wa.me/919999999999?text=Hello%20Glow%20View%20Parlour%2C%20I%20would%20like%20to%20book%20an%20appointment." class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#why-choose"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose" id="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why Us</span>
+                <h2 class="section-title">Why Choose Glow View Parlour?</h2>
+                <p class="section-desc">We are committed to providing the best beauty experience with our expert team and premium services.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon"><i class="fas fa-user-tie"></i></div>
+                    <h3>Expert Beauticians</h3>
+                    <p>Our team consists of certified and experienced professionals dedicated to enhancing your beauty.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-delay="100">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Hygienic Environment</h3>
+                    <p>We maintain the highest standards of cleanliness and hygiene for your safety and comfort.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-delay="200">
+                    <div class="feature-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>Modern Equipment</h3>
+                    <p>State-of-the-art tools and technology to deliver outstanding results every time.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-delay="300">
+                    <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Customer Satisfaction</h3>
+                    <p>Your happiness is our priority. We go above and beyond to exceed your expectations.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-delay="400">
+                    <div class="feature-icon"><i class="fas fa-smile"></i></div>
+                    <h3>Friendly Service</h3>
+                    <p>Warm and welcoming atmosphere where you feel relaxed and pampered from the moment you walk in.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-delay="500">
+                    <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Premium Products</h3>
+                    <p>We use only top-quality, branded products that are gentle on your skin and hair.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Services Preview -->
+    <section class="featured-services" id="featured-services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Services</span>
+                <h2 class="section-title">Featured Services</h2>
+                <p class="section-desc">Discover our most popular beauty treatments crafted just for you.</p>
+            </div>
+            <div class="services-preview-grid">
+                <div class="service-preview-card">
+                    <div class="service-preview-img">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&h=300&fit=crop" alt="Bridal Makeup" loading="lazy">
+                        <div class="service-preview-overlay">
+                            <span class="service-price">From ₹5,999</span>
+                        </div>
+                    </div>
+                    <div class="service-preview-info">
+                        <h3>Bridal Makeup</h3>
+                        <p>Complete bridal beauty package for your special day</p>
+                        <a href="#contact" class="btn btn-outline">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-preview-card">
+                    <div class="service-preview-img">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400&h=300&fit=crop" alt="Hair Styling" loading="lazy">
+                        <div class="service-preview-overlay">
+                            <span class="service-price">From ₹999</span>
+                        </div>
+                    </div>
+                    <div class="service-preview-info">
+                        <h3>Hair Styling</h3>
+                        <p>Expert cuts, spa, and coloring services</p>
+                        <a href="#contact" class="btn btn-outline">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-preview-card">
+                    <div class="service-preview-img">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&h=300&fit=crop" alt="Skin Care" loading="lazy">
+                        <div class="service-preview-overlay">
+                            <span class="service-price">From ₹799</span>
+                        </div>
+                    </div>
+                    <div class="service-preview-info">
+                        <h3>Skin Care</h3>
+                        <p>Facials, cleanups and advanced skin treatments</p>
+                        <a href="#contact" class="btn btn-outline">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-40">
+                <a href="#services" class="btn btn-primary"><i class="fas fa-th-large"></i> View All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beauty Tips Section -->
+    <section class="beauty-tips">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Tips & Advice</span>
+                <h2 class="section-title">Beauty Tips</h2>
+                <p class="section-desc">Simple yet effective tips to keep you looking gorgeous every day.</p>
+            </div>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon"><i class="fas fa-tint"></i></div>
+                    <h3>Stay Hydrated</h3>
+                    <p>Drink at least 8 glasses of water daily to keep your skin glowing and youthful from within.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon"><i class="fas fa-moon"></i></div>
+                    <h3>Beauty Sleep</h3>
+                    <p>Get 7-8 hours of quality sleep every night. Your skin repairs itself while you rest.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Natural Remedies</h3>
+                    <p>Use natural ingredients like honey, turmeric, and aloe vera for gentle skincare treatments.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon"><i class="fas fa-sun"></i></div>
+                    <h3>Sun Protection</h3>
+                    <p>Always apply sunscreen before stepping out. UV rays are the biggest cause of skin aging.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="cta-overlay"></div>
+        <div class="container cta-content">
+            <h2>Ready to Glow?</h2>
+            <p>Book your appointment today and let our experts bring out the best version of you.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+                <a href="tel:+919999999999" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-img-main">
+                        <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=500&h=600&fit=crop" alt="Glow View Parlour Interior" loading="lazy">
+                    </div>
+                    <div class="about-img-secondary">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=300&h=200&fit=crop" alt="Our Salon" loading="lazy">
+                    </div>
+                    <div class="about-experience">
+                        <span class="exp-number">12+</span>
+                        <span class="exp-text">Years of<br>Experience</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">Welcome to Glow View Parlour</h2>
+                    <p class="about-text">Glow View Parlour is a premier beauty destination dedicated to enhancing your natural beauty with professional care and expertise. Since our establishment, we have been serving clients with passion, precision, and personalized attention.</p>
+                    <div class="about-mission-vision">
+                        <div class="mission">
+                            <h4><i class="fas fa-bullseye"></i> Our Mission</h4>
+                            <p>To provide exceptional beauty services that boost confidence and create a luxurious, relaxing experience for every client.</p>
+                        </div>
+                        <div class="vision">
+                            <h4><i class="fas fa-eye"></i> Our Vision</h4>
+                            <p>To become the most trusted and loved beauty parlour, setting new standards in beauty and wellness.</p>
+                        </div>
+                    </div>
+                    <div class="about-highlights">
+                        <div class="highlight"><i class="fas fa-check-circle"></i> Experienced Beauticians</div>
+                        <div class="highlight"><i class="fas fa-check-circle"></i> Hygienic Environment</div>
+                        <div class="highlight"><i class="fas fa-check-circle"></i> Modern Equipment</div>
+                        <div class="highlight"><i class="fas fa-check-circle"></i> Premium Products</div>
+                    </div>
+                    <a href="#services" class="btn btn-primary"><i class="fas fa-arrow-right"></i> Explore Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Offer</span>
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-desc">A wide range of beauty treatments tailored to your needs.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&h=250&fit=crop" alt="Bridal Makeup" loading="lazy">
+                        <div class="service-badge">Popular</div>
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-crown"></i></div>
+                        <h3>Bridal Makeup</h3>
+                        <p>Complete bridal makeover with HD airbrush makeup, eye makeup, draping, and accessories styling.</p>
+                        <div class="service-price-tag">Starting from <strong>₹5,999</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=400&h=250&fit=crop" alt="Party Makeup" loading="lazy">
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-magic"></i></div>
+                        <h3>Party Makeup</h3>
+                        <p>Glamorous party makeup looks that make you the center of attention at any event or celebration.</p>
+                        <div class="service-price-tag">Starting from <strong>₹2,499</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400&h=250&fit=crop" alt="Hair Cut" loading="lazy">
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-cut"></i></div>
+                        <h3>Hair Cut</h3>
+                        <p>Expert haircuts tailored to your face shape, lifestyle, and personal style preferences.</p>
+                        <div class="service-price-tag">Starting from <strong>₹499</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&h=250&fit=crop" alt="Hair Spa" loading="lazy">
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-leaf"></i></div>
+                        <h3>Hair Spa</h3>
+                        <p>Deep conditioning hair spa treatment to rejuvenate, strengthen, and add shine to your hair.</p>
+                        <div class="service-price-tag">Starting from <strong>₹799</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=400&h=250&fit=crop" alt="Hair Coloring" loading="lazy">
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-palette"></i></div>
+                        <h3>Hair Coloring</h3>
+                        <p>Premium hair coloring services with global, highlights, balayage, and ombre techniques.</p>
+                        <div class="service-price-tag">Starting from <strong>₹1,499</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&h=250&fit=crop" alt="Facial" loading="lazy">
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-star"></i></div>
+                        <h3>Facial</h3>
+                        <p>Rejuvenating facial treatments using premium products for radiant, youthful, and glowing skin.</p>
+                        <div class="service-price-tag">Starting from <strong>₹699</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=400&h=250&fit=crop" alt="Cleanup" loading="lazy">
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-tint"></i></div>
+                        <h3>Cleanup</h3>
+                        <p>Deep cleansing treatment to remove impurities, blackheads, and whiteheads for clear skin.</p>
+                        <div class="service-price-tag">Starting from <strong>₹499</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=400&h=250&fit=crop" alt="Skin Care" loading="lazy">
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-heart"></i></div>
+                        <h3>Skin Care</h3>
+                        <p>Advanced skin care treatments including de-tan, skin polishing, and anti-aging therapies.</p>
+                        <div class="service-price-tag">Starting from <strong>₹999</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&h=250&fit=crop" alt="Manicure" loading="lazy">
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-hand-sparkles"></i></div>
+                        <h3>Manicure</h3>
+                        <p>Luxurious manicure services to keep your hands soft, smooth, and beautifully groomed.</p>
+                        <div class="service-price-tag">Starting from <strong>₹399</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=400&h=250&fit=crop" alt="Pedicure" loading="lazy">
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-shoe-prints"></i></div>
+                        <h3>Pedicure</h3>
+                        <p>Refreshing pedicure treatments for beautiful, healthy feet with moisturizing and nail care.</p>
+                        <div class="service-price-tag">Starting from <strong>₹499</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=400&h=250&fit=crop" alt="Waxing" loading="lazy">
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-fire"></i></div>
+                        <h3>Waxing</h3>
+                        <p>Smooth and painless waxing services using premium quality wax for all skin types.</p>
+                        <div class="service-price-tag">Starting from <strong>₹299</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=400&h=250&fit=crop" alt="Threading" loading="lazy">
+                    </div>
+                     <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-minus-circle"></i></div>
+                        <h3>Threading</h3>
+                        <p>Precision eyebrow shaping and facial threading for perfectly defined features.</p>
+                        <div class="service-price-tag">Starting from <strong>₹50</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?w=400&h=250&fit=crop" alt="Mehendi" loading="lazy">
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                        <h3>Mehendi</h3>
+                        <p>Beautiful and intricate mehendi designs for weddings, festivals, and special occasions.</p>
+                        <div class="service-price-tag">Starting from <strong>₹199</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&h=250&fit=crop" alt="Nail Art" loading="lazy">
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-gem"></i></div>
+                        <h3>Nail Art</h3>
+                        <p>Creative and trendy nail art designs with gel polish, extensions, and embellishments.</p>
+                        <div class="service-price-tag">Starting from <strong>₹399</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&h=250&fit=crop" alt="Saree Draping" loading="lazy">
+                    </div>
+                    <div class="service-info">
+                        <div class="service-icon"><i class="fas fa-female"></i></div>
+                        <h3>Saree Draping</h3>
+                        <p>Professional saree draping in multiple styles for weddings, parties, and traditional events.</p>
+                        <div class="service-price-tag">Starting from <strong>₹299</strong></div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Work</span>
+                <h2 class="section-title">Gallery</h2>
+                <p class="section-desc">A glimpse into our beautiful world of artistry and creativity.</p>
+            </div>
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="bridal">Bridal Makeup</button>
+                <button class="filter-btn" data-filter="hair">Hair Styling</button>
+                <button class="filter-btn" data-filter="nail">Nail Art</button>
+                <button class="filter-btn" data-filter="facial">Facial</button>
+                <button class="filter-btn" data-filter="interior">Salon Interior</button>
+                <button class="filter-btn" data-filter="customers">Happy Customers</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="bridal">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&h=500&fit=crop" alt="Bridal Makeup" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-category="hair">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400&h=300&fit=crop" alt="Hair Styling" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=400&h=400&fit=crop" alt="Salon Interior" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-category="nail">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&h=350&fit=crop" alt="Nail Art" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-category="facial">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&h=450&fit=crop" alt="Facial Treatment" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-category="customers">
+                    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=400&h=300&fit=crop" alt="Happy Customer" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-category="bridal">
+                    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=400&h=400&fit=crop" alt="Bridal Look" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-category="hair">
+                    <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=400&h=350&fit=crop" alt="Hair Color" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=400&h=300&fit=crop" alt="Salon Setup" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-category="customers">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&h=450&fit=crop" alt="Happy Client" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-category="nail">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&h=400&fit=crop" alt="Nail Design" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-category="facial">
+                    <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=400&h=300&fit=crop" alt="Facial Service" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+        <button class="lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-desc">Real reviews from real clients who trust us with their beauty.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Priya Sharma" loading="lazy">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Priya Sharma</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Glow View Parlour made my bridal look absolutely stunning! The team was professional, patient, and the makeup lasted all day. I received so many compliments. Highly recommend!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop" alt="Anjali Verma" loading="lazy">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Anjali Verma</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"I've been coming here for over a year now. The hair spa and facials are amazing. The staff is very friendly and the salon is always clean and well-maintained. Love this place!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&h=100&fit=crop" alt="Neha Gupta" loading="lazy">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Neha Gupta</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"The nail art service is incredible! They have so many designs to choose from and the quality is top-notch. My nails have never looked better. Will definitely come back again!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop" alt="Kavita Singh" loading="lazy">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Kavita Singh</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Got my party makeup done here and it was perfect! The artist understood exactly what I wanted and the look was natural yet glamorous. Best parlour in the area!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&h=100&fit=crop" alt="Riya Patel" loading="lazy">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Riya Patel</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"I tried their skin care package and the results were amazing. My skin feels so soft and glowing. The beauticians are very knowledgeable and suggest what's best for your skin type."</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="Deepika Reddy" loading="lazy">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Deepika Reddy</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"The mehendi designs are absolutely gorgeous! The artist was very skilled and finished the intricate bridal mehendi in just a few hours. It looked beautiful and lasted long too!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-desc">We'd love to hear from you. Book your appointment or visit us today!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-form-wrapper">
+                    <h3>Send Us a Message</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Your phone number" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Your email address">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Required</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="bridal">Bridal Makeup</option>
+                                <option value="party">Party Makeup</option>
+                                <option value="haircut">Hair Cut</option>
+                                <option value="hairspa">Hair Spa</option>
+                                <option value="coloring">Hair Coloring</option>
+                                <option value="facial">Facial</option>
+                                <option value="cleanup">Cleanup</option>
+                                <option value="skincare">Skin Care</option>
+                                <option value="manicure">Manicure</option>
+                                <option value="pedicure">Pedicure</option>
+                                <option value="waxing">Waxing</option>
+                                <option value="threading">Threading</option>
+                                <option value="mehendi">Mehendi</option>
+                                <option value="nailart">Nail Art</option>
+                                <option value="saree">Saree Draping</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about your requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full"><i class="fas fa-paper-plane"></i> Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info-wrapper">
+                    <div class="contact-info-card">
+                        <h3>Contact Information</h3>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <h4>Visit Us</h4>
+                                    <p>123, Beauty Avenue, MG Road,<br>Mumbai, Maharashtra - 400001</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div>
+                                    <h4>Call Us</h4>
+                                    <p><a href="tel:+919999999999">+91 99999 99999</a></p>
+                                    <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <h4>Email Us</h4>
+                                    <p><a href="mailto:info@glowviewparlour.com">info@glowviewparlour.com</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                                <div>
+                                    <h4>Business Hours</h4>
+                                    <p>Monday - Saturday: 9:00 AM - 8:00 PM</p>
+                                    <p>Sunday: 10:00 AM - 5:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="https://wa.me/919999999999" class="social-link whatsapp" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.0!2d72.8776!3d19.0760!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDA0JzMzLjYiTiA3MsKwNTInMzkuNCJF!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Glow View Parlour Location"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#home" class="footer-logo">
+                        <span class="logo-icon"><i class="fas fa-spa"></i></span>
+                        <span class="logo-text">Glow View</span>
+                    </a>
+                    <p>Your premier beauty destination for professional treatments and personalized care. Enhancing natural beauty since 2012.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919999999999" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="#services">Bridal Makeup</a></li>
+                        <li><a href="#services">Hair Styling</a></li>
+                        <li><a href="#services">Skin Care</a></li>
+                        <li><a href="#services">Nail Art</a></li>
+                        <li><a href="#services">Facial & Cleanup</a></li>
+                        <li><a href="#services">Mehendi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123, Beauty Avenue, MG Road, Mumbai - 400001</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+919999999999">+91 99999 99999</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@glowviewparlour.com">info@glowviewparlour.com</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Sat: 9AM - 8PM</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Glow View Parlour. All Rights Reserved. Designed with <i class="fas fa-heart"></i> for beauty lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919999999999?text=Hello%20Glow%20View%20Parlour%2C%20I%20would%20like%20to%20book%20an%20appointment." class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
